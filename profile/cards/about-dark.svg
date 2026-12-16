@@ -23,18 +23,14 @@
     .accent { fill: #A855F7; font-family: 'JetBrains Mono', monospace; }
     .accent-bright { fill: #BF83FF; font-family: 'JetBrains Mono', monospace; }
     
-    .branch { animation: drawLine 12s infinite ease-in-out; }
-    .row { animation: rowIn 12s infinite ease-in-out; }
+    .branch { animation: drawLine 1.4s ease-out both; }
+    .row { animation: rowIn 0.45s ease-out both; }
     @keyframes drawLine {
-      0%, 2% { stroke-dashoffset: 0; opacity: 1; }
-      6%, 10% { stroke-dashoffset: 200; opacity: 0.2; }
-      32%, 94% { stroke-dashoffset: 0; opacity: 1; }
+      0% { stroke-dashoffset: 200; opacity: 0.2; }
       100% { stroke-dashoffset: 0; opacity: 1; }
     }
     @keyframes rowIn {
-      0%, 2% { opacity: 1; }
-      6%, 10% { opacity: 0; }
-      24%, 94% { opacity: 1; }
+      0% { opacity: 0; }
       100% { opacity: 1; }
     }
   
@@ -63,7 +59,7 @@
         <text x="1244" y="82" font-size="13" text-anchor="end" class="muted">today</text>
       </g>
     
-      <g class="row" style="animation-delay:0.28s">
+      <g class="row" style="animation-delay:0.18s">
         <rect x="37" y="113" width="10" height="10" rx="2" fill="#A855F7" />
         <text x="72" y="122" font-size="14" class="accent">0170cdc</text>
         
@@ -71,7 +67,7 @@
         <text x="1244" y="122" font-size="13" text-anchor="end" class="muted">this week</text>
       </g>
     
-      <g class="row" style="animation-delay:0.56s">
+      <g class="row" style="animation-delay:0.36s">
         <rect x="37" y="153" width="10" height="10" rx="2" fill="#A855F7" />
         <text x="72" y="162" font-size="14" class="accent">9d664a9</text>
         
@@ -79,7 +75,7 @@
         <text x="1244" y="162" font-size="13" text-anchor="end" class="muted">last month</text>
       </g>
     
-      <g class="row" style="animation-delay:0.84s">
+      <g class="row" style="animation-delay:0.54s">
         <rect x="37" y="193" width="10" height="10" rx="2" fill="#A855F7" />
         <text x="72" y="202" font-size="14" class="accent">aede2d1</text>
         
@@ -87,7 +83,7 @@
         <text x="1244" y="202" font-size="13" text-anchor="end" class="muted">2025</text>
       </g>
     
-      <g class="row" style="animation-delay:1.12s">
+      <g class="row" style="animation-delay:0.72s">
         <rect x="37" y="233" width="10" height="10" rx="2" fill="#A855F7" />
         <text x="72" y="242" font-size="14" class="accent">48fec08</text>
         
@@ -95,7 +91,7 @@
         <text x="1244" y="242" font-size="13" text-anchor="end" class="muted">2025</text>
       </g>
     
-      <g class="row" style="animation-delay:1.40s">
+      <g class="row" style="animation-delay:0.90s">
         <rect x="37" y="273" width="10" height="10" rx="2" fill="#A855F7" />
         <text x="72" y="282" font-size="14" class="accent">a7a85b7</text>
         
